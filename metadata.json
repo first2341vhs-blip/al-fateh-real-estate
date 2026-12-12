@@ -1,0 +1,6 @@
+{
+  "name": "الفاتح للعقارات",
+  "description": "منصة الفاتح للعقارات لتسويق وعرض العقارات للبيع والإيجار بمختلف أنواعها واستقبال طلبات المعاينة.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
